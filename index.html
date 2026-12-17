@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>期末作業</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="container">
+
+	<!-- 網站標題 -->
+	<header>
+
+		<div class="logo">CHIAYI<span> INFO</span></div>
+		<h1>大嘉義情報局</h1>
+		<p>發掘嘉義大小事，分享生活每一刻</p>
+
+	</header>
+
+	<!-- 發布情報 -->
+	<section class="form-area">
+		<h2>＋ 發布新情報</h2>
+
+		<input type="text" id="title" placeholder="輸入情報標題">
+
+		<textarea id="content" placeholder="分享你想發布的情報..."></textarea>
+
+		<label class="upload-label" for="photo">
+			📷 選擇照片
+		</label>
+		<input type="file" id="photo" accept="image/*">
+
+		<div id="preview"></div>
+
+		<button id="submit">發布情報</button>
+	</section>
+
+	<!-- 情報列表 -->
+	<section class="notice-area">
+		<div class="section-title">
+			<h2>最新情報</h2>
+			<span> LATEST NEWS </span>
+		</div>
+
+		<div id="list">
+			<p id="empty">目前還沒有情報，成為第一個分享的人吧！</p>
+		</div>
+	</section>
+
+	<footer>
+		CHIAYI INFORMATION BUREAU
+		<p>大嘉義情報局 © 2026</p>
+	</footer>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
