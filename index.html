@@ -5,45 +5,48 @@
   <meta charset="UTF-8">
   <title>大嘉義情報局</title>
 
-  <!-- 連接 CSS -->
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
 
-<div class="container">
+  <div class="container">
 
-  <header>
-    <h1>大嘉義情報局</h1>
-    <p>分享嘉義大小事，發現生活新情報</p>
-  </header>
+    <header>
+      <h1>大嘉義情報局</h1>
+      <p>分享嘉義大小事，發現生活新情報</p>
+    </header>
 
-  <div class="form">
-    <h2>發布新情報</h2>
+    <div class="form">
+      <h2>發布新情報</h2>
 
-    <input id="title" type="text" placeholder="輸入情報標題">
+      <p>情報標題</p>
+      <input type="text" id="title" placeholder="輸入標題">
 
-    <textarea id="content" placeholder="輸入情報內容"></textarea>
+      <p>情報內容</p>
+      <textarea id="content" placeholder="輸入內容"></textarea>
 
-    <p>選擇照片：</p>
-    <input id="photo" type="file" accept="image/*">
+      <p>選擇照片</p>
+      <input type="file" id="photo" accept="image/*">
 
-    <button onclick="addNotice()">發布情報</button>
-  </div>
-
-  <div class="notices">
-    <h2>最新情報</h2>
-    <div id="list">
-      <p id="empty">目前還沒有情報。</p>
+      <button onclick="addNotice()">發布情報</button>
     </div>
+
+    <div class="notices">
+      <h2>最新情報</h2>
+
+      <div id="list">
+        <p id="empty">目前還沒有情報。</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>CHIAYI INFORMATION BUREAU</p>
+      <p>大嘉義情報局</p>
+    </footer>
+
   </div>
-
-  <footer>CHIAYI INFORMATION BUREAU</footer>
-
-</div>
-
-<!-- 連接 JavaScript -->
-<script src="script.js"></script>
 
 </body>
 </html>
