@@ -6,7 +6,7 @@ function addNotice() {
   let content = document.getElementById("content").value;
   let photo = document.getElementById("photo");
 
-  // 檢查有沒有輸入內容
+  // 檢查是否有輸入
   if (title == "" || content == "") {
     alert("請輸入標題和內容！");
     return;
@@ -16,16 +16,16 @@ function addNotice() {
   let notice = document.createElement("div");
   notice.className = "notice";
 
-  // 顯示標題
+  // 建立標題
   let h3 = document.createElement("h3");
   h3.innerText = title;
 
-  // 顯示日期
+  // 建立日期
   let date = document.createElement("p");
   date.className = "date";
   date.innerText = new Date().toLocaleDateString();
 
-  // 顯示內容
+  // 建立內容
   let p = document.createElement("p");
   p.innerText = content;
 
@@ -33,19 +33,16 @@ function addNotice() {
   notice.appendChild(date);
   notice.appendChild(p);
 
-  // 如果有選擇照片
+  // 顯示照片
   if (photo.files.length > 0) {
-
     let img = document.createElement("img");
     img.src = URL.createObjectURL(photo.files[0]);
-
     notice.appendChild(img);
   }
 
   // 建立刪除按鈕
   let del = document.createElement("button");
   del.innerText = "刪除公告";
-  del.className = "delete";
 
   del.onclick = function() {
     notice.remove();
@@ -53,11 +50,11 @@ function addNotice() {
 
   notice.appendChild(del);
 
-  // 將公告放到最上面
+  // 顯示公告
   let list = document.getElementById("list");
   list.prepend(notice);
 
-  // 移除原本的提示
+  // 移除空白提示
   let empty = document.getElementById("empty");
 
   if (empty != null) {
